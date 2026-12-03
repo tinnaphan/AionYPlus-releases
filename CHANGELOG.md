@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.1
+- เอาช่อง PM2.5 ออก เพราะ Aion Y Plus ไม่มีเซนเซอร์ PM2.5 (มีแค่แผ่นกรอง)
+- Removed the PM2.5 reading: the Aion Y Plus has a PM2.5 filter but no sensor
+
 ## 0.33.0
 - เลือกสีรูปรถ 3 มิติได้ 7 สีตามที่ขายในไทย ในตั้งค่า
 - Choose the 3D car picture's colour from the seven colours sold in Thailand, under Settings
