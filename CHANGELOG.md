@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.5
+- แก้แอปค้างเป็นพักๆ บนกล่องสเปกต่ำ: ย้ายงานหนัก (อ่านข้อมูลป้ายความเร็ว ระบายสีรถ) ออกจากหน้าจอหลัก และเปิด "ลดเอฟเฟกต์" ให้เองบนกล่องที่แรมน้อยหรือคอร์น้อย
+- Fixed intermittent stalls on slower boxes: heavy work moved off the main thread, and fewer effects by default on low-memory boxes
+
 ## 0.33.4
 - เอาลูกศรปรับอุณหภูมิออก แสดงเฉพาะอุณหภูมิที่แอร์รถตั้งไว้
 - Removed the temperature arrows; the row now only shows the temperature the car's A/C is set to
