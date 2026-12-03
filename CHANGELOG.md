@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.2
+- แก้ปรับอุณหภูมิแอร์ไม่ได้เมื่อรถยังทำคำสั่งก่อนหน้าไม่เสร็จ: แอปรอแล้วส่งค่าล่าสุดให้เอง และลองใหม่เมื่อรถยังไม่ว่าง
+- Fixed A/C temperature changes refused with "another vehicle operation not complete": the app now waits for the car and sends the latest setting
+
 ## 0.33.1
 - เอาช่อง PM2.5 ออก เพราะ Aion Y Plus ไม่มีเซนเซอร์ PM2.5 (มีแค่แผ่นกรอง)
 - Removed the PM2.5 reading: the Aion Y Plus has a PM2.5 filter but no sensor
