@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.3
+- ตอนรถเปิดอยู่ ปุ่มปรับอุณหภูมิไม่ส่งคำสั่งแล้ว เพราะ GAC รับคำสั่งแอร์จากระยะไกลเฉพาะตอนดับเครื่องและล็อกรถ ค่าที่ตั้งจะใช้ตอนสั่งเปิดแอร์ครั้งหน้า
+- While the car is on, the temperature arrows no longer send a command (GAC takes remote A/C commands only with the car off and locked); the value is kept for the next remote start
+
 ## 0.33.2
 - แก้ปรับอุณหภูมิแอร์ไม่ได้เมื่อรถยังทำคำสั่งก่อนหน้าไม่เสร็จ: แอปรอแล้วส่งค่าล่าสุดให้เอง และลองใหม่เมื่อรถยังไม่ว่าง
 - Fixed A/C temperature changes refused with "another vehicle operation not complete": the app now waits for the car and sends the latest setting
