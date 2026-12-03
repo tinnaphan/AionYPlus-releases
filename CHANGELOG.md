@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.4
+- เอาลูกศรปรับอุณหภูมิออก แสดงเฉพาะอุณหภูมิที่แอร์รถตั้งไว้
+- Removed the temperature arrows; the row now only shows the temperature the car's A/C is set to
+
 ## 0.33.3
 - ตอนรถเปิดอยู่ ปุ่มปรับอุณหภูมิไม่ส่งคำสั่งแล้ว เพราะ GAC รับคำสั่งแอร์จากระยะไกลเฉพาะตอนดับเครื่องและล็อกรถ ค่าที่ตั้งจะใช้ตอนสั่งเปิดแอร์ครั้งหน้า
 - While the car is on, the temperature arrows no longer send a command (GAC takes remote A/C commands only with the car off and locked); the value is kept for the next remote start
