@@ -1,5 +1,11 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.33.0
+- เลือกสีรูปรถ 3 มิติได้ 7 สีตามที่ขายในไทย ในตั้งค่า
+- Choose the 3D car picture's colour from the seven colours sold in Thailand, under Settings
+- ค่าไฟเริ่มต้นในหน้าสถิติการเดินทางเป็นราคา PTT EV Station PluZ (DC On-Peak 7.9 บาท/kWh)
+- Default electricity price on the trip page is PTT EV Station PluZ DC On-Peak (7.9 THB/kWh)
+
 ## 0.32.0
 - แจ้งเตือนเมื่อมีเวอร์ชันใหม่: จุดที่รูปเฟือง และปุ่มดาวน์โหลดในตั้งค่า
 - Notice when a newer version is available, with a download button in Settings
