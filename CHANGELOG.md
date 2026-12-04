@@ -1,5 +1,11 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.34.0
+- อัปเดตแอปได้ในปุ่มเดียว: กด "อัปเดต" ในตั้งค่า แอปดาวน์โหลดเองแล้วเปิดหน้าติดตั้งของ Android (ครั้งแรก Android จะให้อนุญาตแอปนี้ติดตั้งแอปก่อน)
+- ค่าไฟแยก On-Peak 7.9 และ Off-Peak 6.6 บาท/kWh (ราคา PTT EV Station PluZ แก้ได้ทั้งคู่) แต่ละเที่ยวคิดตามช่วงเวลาของการชาร์จก่อนหน้า และรายการชาร์จบอกช่วงเวลากับค่าไฟ
+- One-button update: press "Update" in Settings and the app downloads the new version and opens Android's installer
+- Separate On-Peak (7.9) and Off-Peak (6.6 THB/kWh) prices; each trip is priced by the period of the charge before it
+
 ## 0.33.5
 - แก้แอปค้างเป็นพักๆ บนกล่องสเปกต่ำ: ย้ายงานหนัก (อ่านข้อมูลป้ายความเร็ว ระบายสีรถ) ออกจากหน้าจอหลัก และเปิด "ลดเอฟเฟกต์" ให้เองบนกล่องที่แรมน้อยหรือคอร์น้อย
 - Fixed intermittent stalls on slower boxes: heavy work moved off the main thread, and fewer effects by default on low-memory boxes
