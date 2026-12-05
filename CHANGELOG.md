@@ -1,5 +1,11 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.36.0
+- ปักหมุดแอปได้ 8 แอป (จากเดิม 6)
+- กดค้างที่แอปในแถบล่างโดยไม่ลาก จะมีปุ่ม × ขึ้นที่แต่ละแอป กดเพื่อเอาออกจากหมุด (กดค้างแล้วลากยังใช้สลับตำแหน่งได้เหมือนเดิม) ส่วนการปักเพิ่ม กดค้างที่แอปในหน้ารวมแอป
+- ถ้าปักครบ 8 แล้ว แอปจะบอกให้เอาออกก่อน แทนที่จะลบแอปเก่าทิ้งเอง
+- Up to 8 pinned apps; press and hold one in the bottom bar to show remove marks, and pinning a ninth asks you to remove one first
+
 ## 0.35.1
 - แก้เปลี่ยนสีรถแล้วรูปไม่เปลี่ยนทันที ต้องออกแล้วเข้าแอปใหม่ (เจอบนกล่อง Carlinkit)
 - Fixed the car picture keeping its old colour until the app was reopened
