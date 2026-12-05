@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.38.1
+- แก้ระยะทางแต่ละเที่ยวน้อยกว่าที่วิ่งจริง: เมื่อ GAC ส่งเลขไมล์ค้าง (รถขึ้นว่าออฟไลน์) แอปใช้ระยะจาก GPS ของกล่องแทน และระยะที่เลขไมล์มาอัปเดตทีหลังตอนดับรถ จะนับรวมเข้ากับเที่ยวนั้น
+- Fixed trips counting less distance than driven: a stale GAC odometer now falls back to the box's GPS, and odometer that catches up after switching off is added to the drive it belongs to
+
 ## 0.38.0
 - หน้าสถิติการเดินทางใหม่ แบ่งเป็น 3 แท็บ: ภาพรวม (ตัวเลขหลัก กราฟ 14 วัน และเที่ยวล่าสุด), ประวัติ (การเดินทางและการชาร์จทั้งหมด) และค่าไฟและตั้งค่า
 - Redesigned trip statistics with three tabs: overview, history, and prices and settings
