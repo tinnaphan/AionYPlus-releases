@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.40.0
+- บันทึกอาการแบตวูบ: เมื่อ % แบตลดลงตั้งแต่ 3% ภายใน 30 นาที มากกว่าที่ระยะทางอธิบายได้ แอปจะบันทึกพร้อมข้อมูลก่อนและหลังเกิด (ความเร็ว อุณหภูมิแบต อุณหภูมินอกรถ แบต 12V ตำแหน่ง) ดูได้ในหน้าสถิติ แท็บ "แบตวูบ" และส่งออกเป็นไฟล์ให้ศูนย์บริการได้ แบตที่เด้งกลับขึ้นเองโดยไม่ชาร์จก็บันทึกด้วย
+- Battery drop log: sudden falls (and rebounds without charging) are recorded with the conditions around them, shown in a new tab and exportable for a service centre
+
 ## 0.39.0
 - ปุ่ม "หน้าจอรถ" ที่แถบบน กดแล้วกลับไปหน้าจอของรถ ผ่านแอป Exit ของกล่อง (แสดงเฉพาะกล่องที่มีแอป Exit)
 - A "Car screen" button in the top bar returns to the car's own screen through the box's Exit app, on boxes that have one
