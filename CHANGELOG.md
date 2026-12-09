@@ -1,5 +1,9 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.39.0
+- ปุ่ม "หน้าจอรถ" ที่แถบบน กดแล้วกลับไปหน้าจอของรถ ผ่านแอป Exit ของกล่อง (แสดงเฉพาะกล่องที่มีแอป Exit)
+- A "Car screen" button in the top bar returns to the car's own screen through the box's Exit app, on boxes that have one
+
 ## 0.38.1
 - แก้ระยะทางแต่ละเที่ยวน้อยกว่าที่วิ่งจริง: เมื่อ GAC ส่งเลขไมล์ค้าง (รถขึ้นว่าออฟไลน์) แอปใช้ระยะจาก GPS ของกล่องแทน และระยะที่เลขไมล์มาอัปเดตทีหลังตอนดับรถ จะนับรวมเข้ากับเที่ยวนั้น
 - Fixed trips counting less distance than driven: a stale GAC odometer now falls back to the box's GPS, and odometer that catches up after switching off is added to the drive it belongs to
