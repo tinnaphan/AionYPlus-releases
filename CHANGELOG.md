@@ -1,5 +1,10 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.43.0
+- เลือกมุมมองรถ 3D ได้ 4 มุมในหน้าตั้งค่า: ด้านหน้า อีกฝั่ง ด้านข้าง และด้านหลัง ทุกมุมเปิดประตูและฝาท้ายตามรถจริง เปลี่ยนสีรถได้ ไฟหน้าเปิดปิดตามรถ และล้อหมุนตอนขับ
+- Choose the 3D car's view under Settings: front, other side, side or rear. Every view shows open doors, takes the body colour, follows the lights and turns its wheels
+- ใส่เครดิตผู้สร้างโมเดล 3D ตามไลเซนส์ CC BY / Credit for the 3D model's author, as its CC BY licence asks
+
 ## 0.42.1
 - แก้แอปปิดตัวเองตอนเปิดแท็บสุขภาพแบต: กราฟแบต 12V พังเมื่อมีค่าตอนจอดตั้งแต่ 13 V ขึ้นไป
 - ค่าเกิน 13.2 V ตอนรถดับ (รถยังชาร์จแบต 12V อยู่) ไม่นับเป็นค่าตอนจอดแล้ว

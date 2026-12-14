@@ -91,3 +91,4 @@ may stop working at any time, and is for use with your own car and account at yo
 
 - โปรโตคอลของ GAC พอร์ตมาจาก [gac-connect](https://github.com/wattferry/gac-connect) (MIT)
 - แผนที่และข้อมูลสถานที่ © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors ค้นหาโดย Nominatim และ Photon เส้นทางโดย OSRM
+- รูปรถ 3D เรนเดอร์จากโมเดล ["GAC Aion Y"](https://sketchfab.com/3d-models/gac-aion-y-5ed12ad3574c46529064875faa11b748) โดย Nieve5677 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) ปรับวัสดุ ท่าประตู มุมกล้อง และสีรถ
