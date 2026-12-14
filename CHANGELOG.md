@@ -1,5 +1,11 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.43.1
+- ชาร์จตอนกล่องเปิดอยู่ (เช่นนั่งรอในรถที่ตู้ชาร์จ DC) ถูกนับเป็นการชาร์จแล้ว และแยกเที่ยวก่อนกับหลังชาร์จออกจากกัน เดิมทั้งเที่ยวและการชาร์จนั้นไม่ถูกคิดเงินเลย
+- ค่าไฟต่อเที่ยวและต้นทุนต่อกิโลเมตรรวมไฟที่สูญเสียระหว่างชาร์จราว 10% ให้ตรงกับค่าไฟเดือนนี้
+- มิเตอร์ TOU: เที่ยวที่ยังไม่รู้ว่าชาร์จจากไหน คิดราคา Off-Peak ของบ้าน (เดิมคิด On-Peak ซึ่งแพงเกินจริง)
+- Charging seen with the box on is now counted and splits the drive; trip costs include charging losses; TOU trips with no known charge use the night rate
+
 ## 0.43.0
 - เลือกมุมมองรถ 3D ได้ 4 มุมในหน้าตั้งค่า: ด้านหน้า อีกฝั่ง ด้านข้าง และด้านหลัง ทุกมุมเปิดประตูและฝาท้ายตามรถจริง เปลี่ยนสีรถได้ ไฟหน้าเปิดปิดตามรถ และล้อหมุนตอนขับ
 - Choose the 3D car's view under Settings: front, other side, side or rear. Every view shows open doors, takes the body colour, follows the lights and turns its wheels
