@@ -1,9 +1,9 @@
-# Aion Y Plus Dashboard
+# GAC AION Dashboard
 
 แอป Android สำหรับกล่อง AI Box ในรถ (ทดสอบกับ Ottocast P3, Android 12 จอแนวนอน) ใช้เป็นหน้าโฮมของกล่อง
-แสดงข้อมูลรถ GAC Aion Y Plus แบบสด และสั่งรถผ่าน cloud ของแอป GAC
+แสดงข้อมูลรถ GAC AION (Y Plus, V, i60) แบบสด และสั่งรถผ่าน cloud ของแอป GAC
 
-*An Android home screen for in-car AI boxes that shows live data from a GAC Aion Y Plus and sends remote commands through GAC's cloud. Thai and English. See [English summary](#english-summary).*
+*An Android home screen for in-car AI boxes that shows live data from a GAC AION (Y Plus, V or i60) and sends remote commands through GAC's cloud. Thai and English. See [English summary](#english-summary).*
 
 > **ไม่ใช่แอปทางการของ GAC** แอปนี้ใช้ API ที่ GAC ไม่ได้เปิดให้ใช้อย่างเป็นทางการ อาจใช้ไม่ได้ทันทีถ้า GAC เปลี่ยนระบบ
 > และอาจขัดกับเงื่อนไขการใช้งานของ GAC ใช้กับรถและบัญชีของคุณเองเท่านั้น และรับความเสี่ยงเอง
@@ -12,7 +12,7 @@
 
 ## ดาวน์โหลด
 
-ไปที่หน้า [Releases](../../releases/latest) แล้วดาวน์โหลดไฟล์ `AionYPlus-vX.Y.Z.apk` ของรุ่นล่าสุด
+ไปที่หน้า [Releases](../../releases/latest) แล้วดาวน์โหลดไฟล์ `GAC-AION-vX.Y.Z.apk` ของรุ่นล่าสุด
 
 ## ทำอะไรได้
 
@@ -54,7 +54,7 @@
 2. เปิดไฟล์ APK บนกล่อง อนุญาต "ติดตั้งแอปที่ไม่รู้จัก" แล้วติดตั้ง
 3. เปิดแอป หน้าต้อนรับจะขอสิทธิ์ตำแหน่ง (สำหรับความเร็ว) และไมโครโฟน (สำหรับสั่งด้วยเสียง)
 4. ล็อกอินด้วยบัญชีแอป GAC: เบอร์มือถือ จิ๊กซอว์ และรหัส SMS
-5. ถ้าต้องการใช้เป็นหน้าโฮม กดปุ่ม Home แล้วเลือก "Aion Y Plus" และ "ทุกครั้ง"
+5. ถ้าต้องการใช้เป็นหน้าโฮม กดปุ่ม Home แล้วเลือก "GAC AION" และ "ทุกครั้ง"
 
 ต้องใช้ Android 8.0 ขึ้นไป และกล่องต้องต่ออินเทอร์เน็ต
 
@@ -75,7 +75,7 @@
 
 ## English summary
 
-Aion Y Plus Dashboard is an unofficial Android launcher for in-car AI boxes (tested on an Ottocast P3, Android 12, landscape).
+GAC AION Dashboard is an unofficial Android launcher for in-car AI boxes (tested on an Ottocast P3, Android 12, landscape).
 It shows live data from a GAC Aion Y Plus (GPS speed, battery, range, charging, doors, climate) and sends remote
 commands through GAC's cloud: A/C with temperature and fan level, lock and unlock (PIN protected), windows, roof,
 tailgate, lights, horn and battery preheat. It includes an OpenStreetMap panel with place search and nearby chargers,
@@ -92,3 +92,5 @@ may stop working at any time, and is for use with your own car and account at yo
 - โปรโตคอลของ GAC พอร์ตมาจาก [gac-connect](https://github.com/wattferry/gac-connect) (MIT)
 - แผนที่และข้อมูลสถานที่ © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors ค้นหาโดย Nominatim และ Photon เส้นทางโดย OSRM
 - รูปรถ 3D เรนเดอร์จากโมเดล ["GAC Aion Y"](https://sketchfab.com/3d-models/gac-aion-y-5ed12ad3574c46529064875faa11b748) โดย Nieve5677 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) ปรับวัสดุ ท่าประตู มุมกล้อง และสีรถ
+- รูปรถ AION V เรนเดอร์จากโมเดล ["GAC AION V"](https://sketchfab.com/3d-models/gac-aion-v-98f3b76c66974067ae037d095787b75a) โดย GARAGISTA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) ปรับวัสดุ ท่าประตู มุมกล้อง และสีรถ
+- รูปรถ AION i60 เรนเดอร์จากโมเดล ["aion i60"](https://sketchfab.com/3d-models/aion-i60-f68886d2175f4616935990fe53153844) โดย GARAGISTA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) ปรับวัสดุ ท่าประตู มุมกล้อง และสีรถ
