@@ -1,5 +1,11 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.45.0
+- หน้าสถิติการเดินทางออกแบบใหม่ทั้ง 5 แท็บให้เข้าชุดกับหน้าหลัก: เกจอัตราสิ้นเปลือง รูปรถของคุณกับข้อมูลเที่ยวนี้ และวงค่าชาร์จที่แยกบ้านกับนอกบ้าน
+- แท็บภาพรวมสลับเป็นปฏิทินรายเดือนได้: แต่ละวันบอกระยะทาง แตะวันเพื่อดูเที่ยวและการชาร์จของวันนั้น แอปจำมุมมองที่เลือกไว้
+- สุขภาพแบตแสดงเป็นเกจ และแรงดันแบต 12V เป็นกราฟเส้น คำอธิบายยาวซ่อนไว้หลังปุ่ม กดเปิดอ่านได้
+- The trip statistics pages are redesigned to match the dashboard: a consumption dial, your car with this trip's figures, and charging cost split between home and away. The overview can switch to a monthly calendar; tap a day for its trips and charges. Battery health is a dial, the 12V voltage a line chart
+
 ## 0.44.1
 - AION i60 มีรูปรถแบบเดียวคือรูป 3D ของรุ่นเอง (เปิดประตู ฝาท้าย และไฟได้) เอาตัวเลือกรูปวาดมุมบนออกสำหรับรุ่นนี้
 - The i60 shows only its own 3D picture; the top-view drawing is no longer offered for it
