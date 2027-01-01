@@ -1,5 +1,13 @@
 # บันทึกการเปลี่ยนแปลง
 
+## 0.46.0
+- แก้ "ติดต่อเซิร์ฟเวอร์ GAC ไม่ได้" บนกล่อง Android 13 ลงไป: GAC เปลี่ยนใบรับรองความปลอดภัยเมื่อ 28 ธ.ค. 2026 ไปใช้ผู้ออกรุ่นใหม่ที่ Android รุ่นเก่ายังไม่รู้จัก แอปจึงแนบใบรับรองของผู้ออกรายนั้น (GlobalSign) มาให้ ใช้กับเซิร์ฟเวอร์ GAC เท่านั้น
+- ถ้าต่อเซิร์ฟเวอร์ GAC ไม่ได้ แอปจะบอกสาเหตุพร้อมรหัสสั้น ๆ เช่น DNS, TLS หรือ TIMEOUT
+- Fixes "Cannot reach the GAC server" on Android 13 and older: on 28 Dec 2026 GAC moved to a certificate from a newer GlobalSign root that older Android does not know, so the app now carries that root, for GAC's servers only. Connection failures also say what broke (DNS, TLS, TIMEOUT...)
+- ช่องความเร็วออกแบบใหม่ให้คล้ายเรือนไมล์ของรถจริง: วงแหวนฟ้าขาวมีขีดวิ่งตามความเร็ว ขอบล่างสีฟ้า และตัวเลขทรงเหลี่ยมมน ป้ายจำกัดความเร็วย้ายไปมุมขวาล่างของวง วิ่งเกินป้ายแล้วทั้งวง ขอบล่าง และตัวเลขเปลี่ยนเป็นสีแดง
+- The speed panel now looks like the car's own cluster: a blue and white ring with a pointer that follows the speed, a blue foot and rounded-square numerals. The speed limit sign moves to the lower right of the ring; the ring, foot and number turn red over the limit
+- ทดสอบด้วยเทสต์อัตโนมัติและภาพจำลองแล้ว แต่ตอนออกรุ่นยังไม่ได้ลองบนกล่องจริง · Checked by automated tests and rendered screens; not yet tried on a real box at release
+
 ## 0.45.2
 - แบตลูกใหญ่เก็บข้อมูลได้ต่อเนื่องขึ้น: ชาร์จ AC แล้วกล่องหลับกลางทาง แอปจะวัดต่อจากเดิมเมื่อกล่องตื่นและรถยังชาร์จอยู่ เดิมหายไปเกิน 10 นาทีต้องเริ่มวัดใหม่
 - ค่าที่ GAC ส่งมาไม่ครบบางครั้ง ไม่ทำให้การวัดถูกตัดกลางคันแล้ว
